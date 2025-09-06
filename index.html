@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Demande de congé</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar-brand {
+      font-weight: bold;
+    }
+    .card {
+      border-radius: 12px;
+    }
+    footer {
+      background-color: #f8f9fa;
+      border-top: 1px solid #ddd;
+      padding: 30px 0;
+      margin-top: 40px;
+    }
+    .btn-dark {
+      background-color: #0d1b2a;
+      border: none;
+    }
+    .btn-dark:hover {
+      background-color: #1b263b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">RH Dashboard</a>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Mes congés</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Demande de congé</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Administration</a></li>
+      </ul>
+      <div class="ms-3">
+        <img src="https://via.placeholder.com/30" class="rounded-circle" alt="user">
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <!-- Formulaire -->
+    <div class="card shadow-sm p-4 mb-5">
+      <h4 class="mb-3">Nouvelle demande de congé</h4>
+      <p class="text-muted">Remplissez le formulaire ci-dessous pour soumettre votre demande de congé.</p>
+
+      <form>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label class="form-label">Date de début</label>
+            <input type="date" class="form-control">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Date de fin</label>
+            <input type="date" class="form-control">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Type de congé</label>
+          <select class="form-select">
+            <option selected disabled>Sélectionnez un type de congé</option>
+            <option>Congés payés</option>
+            <option>Congé maladie</option>
+            <option>Congé personnel</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Justification</label>
+          <textarea class="form-control" rows="3" maxlength="500" placeholder="Décrivez la raison de votre demande de congé..."></textarea>
+          <small class="text-muted">Maximum 500 caractères</small>
+        </div>
+
+        <div class="alert alert-light border-start border-4 border-secondary">
+          <strong>Information importante :</strong><br>
+          Votre demande sera transmise à votre manager pour validation. Vous recevrez une notification par email une fois la décision prise.
+        </div>
+
+        <div class="d-flex gap-3">
+          <button type="submit" class="btn btn-dark">Soumettre la demande</button>
+          <button type="reset" class="btn btn-outline-secondary">Réinitialiser</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Dernières demandes -->
+    <div class="card shadow-sm p-4">
+      <h5 class="mb-3">Mes dernières demandes</h5>
+      <ul class="list-group">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span>Congés payés <small class="text-muted">(15/03/2025 - 19/03/2025)</small></span>
+          <span class="badge bg-warning text-dark">En attente</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span>Congé personnel <small class="text-muted">(08/02/2025 - 08/02/2025)</small></span>
+          <span class="badge bg-success">Approuvé</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row text-muted">
+        <div class="col-md-3">
+          <h6>Contact RH</h6>
+          <p>rh@enterprise.com<br>+33 123 45 67 89<br>Lun-Ven 9h-17h</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Adresse</h6>
+          <p>123 Rue de l’Entreprise<br>75001 Paris, France</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Liens utiles</h6>
+          <p>
+            <a href="#">Politique de congés</a><br>
+            <a href="#">Guide employé</a><br>
+            <a href="#">Support technique</a>
+          </p>
+        </div>
+        <div class="col-md-3">
+          <h6>Assistance</h6>
+          <p>
+            <a href="#">Centre d’aide</a><br>
+            <a href="#">FAQ</a><br>
+            <a href="#">Signaler un problème</a>
+          </p>
+        </div>
+      </div>
+      <div class="text-center small mt-4">© 2025 Entreprise. Tous droits réservés.</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+    

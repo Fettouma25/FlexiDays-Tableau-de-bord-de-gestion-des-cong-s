@@ -1,0 +1,226 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  /* background: linear-gradient(to bottom, #F0F3FF, #E8EDF7); */
+   background: linear-gradient(125deg, #cbb597, #6DD5FA);
+  color: #1B263B;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #1B263B, #2C3E91);
+  padding: 12px 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  color: white;
+}
+
+header h1 {
+  color: white;
+  font-size: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  text-decoration: underline;
+}
+
+/* USER ICON */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: white;
+}
+
+/* MAIN TITLES */
+.TitrePrincipal {
+  text-align: center;
+  font-size: 37px;
+  margin: 25px 0 5px 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ParagraphePrincipal {
+   margin-left: 95px;
+  margin-bottom: 25px;
+  /* font-family: Georgia, 'Times New Roman', Times, serif; */
+  font-family: 'Mystery Quest';
+  font-size:25px;
+  font-style:italic;
+  text-align: center;
+  
+}
+
+/* SUMMARY CARDS */
+.summary {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 20px 0 30px 0;
+}
+
+.summary-box {
+  width: 180px;
+  background-color: #eae6e0;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.summary-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.summary-box span {
+  font-size: 22px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.number {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.label {
+  font-size: 12px;
+  color: #555;
+}
+
+/* LEAVE CARDS TABLE STYLE */
+.leave-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+}
+
+.leave-card {
+  /* background: #12000f ; */
+  background-color: #dacebc;
+  border-radius: 20px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height:150px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  color:rgb(87, 81, 81);
+  
+}
+
+
+
+.leave-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leave-card h3 {
+  font-size: 20px;
+  color: #4b1802;
+  font-style: italic;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+}
+
+.status.waiting {
+  background-color: #F39C12;
+  font-size: 15px;
+  
+}
+
+.status.approved {
+  background-color: #28A745;
+  font-size: 15px;
+}
+
+.status.refused {
+  background-color: #DC3545;
+  font-size: 15px;
+}
+
+.leave-card-details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.leave-card-details div {
+  margin: 3px 0;
+}
+
+.leave-card-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.leave-card-actions button {
+  font-size: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.leave-card-actions .edit {
+  background: linear-gradient(125deg, #cbb597, #6DD5FA);
+  color: white;
+}
+
+.leave-card-actions .cancel {
+  background: linear-gradient(125deg, #ff6a6a, #c0392b);
+  color: white;
+}
+
+footer {
+  
+  color: rgb(70, 22, 14);
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: rgb(234, 227, 224); 
+}

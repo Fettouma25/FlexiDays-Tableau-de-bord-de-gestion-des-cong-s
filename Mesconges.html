@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes congés</title>
+<link rel="stylesheet" href="Mesconges.css">
+</head>
+<body>
+
+<header>
+  <h1>RH Dashboard</h1>
+  <nav>
+    <a href="Dashboard.html">Dashboard</a>
+    <a href="Mesconges.html" class="active">Mes congés</a>
+    <a href="Demandedeconge.html">Demande de congé</a>
+    <a href="Administration.html">Administration</a>
+  </nav>
+  <div class="user-icons">
+        <span>👤</span>
+        <span> Fatima-ezzahra Baalla </span>
+      </div>
+</header>
+
+<main>
+  <div class="TitrePrincipal">Mes congés</div>
+  <div class="ParagraphePrincipal">Consultez et gérez vos demandes de congés</div>
+
+  <!-- SUMMARY CARDS -->
+  <div class="summary">
+    <div class="summary-box">
+      <span>📅</span>
+      <div class="number">23</div>
+      <div class="label">Solde restant</div>
+    </div>
+    <div class="summary-box">
+      <span>✅</span>
+      <div class="number">12</div>
+      <div class="label">Approuvés</div>
+    </div>
+    <div class="summary-box">
+      <span>⏳</span>
+      <div class="number">2</div>
+      <div class="label">En attente</div>
+    </div>
+    <div class="summary-box">
+      <span>❌</span>
+      <div class="number">1</div>
+      <div class="label">Refusés</div>
+    </div>
+  </div>
+
+  <!-- LEAVE CARDS -->
+  <div class="leave-section">
+    <div class="leave-card">
+      <div class="leave-card-header">
+        <h3>Congés d'été</h3>
+        <span class="status waiting">En attente</span>
+      </div>
+      <div class="leave-card-details">
+        <div>Du 15 juillet 2025 au 29 juillet 2025</div>
+        <div>Durée: 15 jours</div>
+        <div>Type: Congés payés</div>
+      </div>
+      <div class="leave-card-actions">
+        <button class="edit">Modifier</button>
+        <button class="cancel">Annuler</button>
+      </div>
+    </div>
+
+    <div class="leave-card">
+      <div class="leave-card-header">
+        <h3>Pont de mai</h3>
+        <span class="status approved">Approuvé</span>
+      </div>
+      <div class="leave-card-details">
+        <div>Du 1 mai 2025 au 2 mai 2025</div>
+        <div>Durée: 1 jour</div>
+        <div>Type: Congés payés</div>
+      </div>
+    </div>
+
+    <div class="leave-card">
+      <div class="leave-card-header">
+        <h3>Congés de Noël</h3>
+        <span class="status refused">Refusé</span>
+      </div>
+      <div class="leave-card-details">
+        <div>Du 23 décembre 2024 au 2 janvier 2025</div>
+        <div>Durée: 11 jours</div>
+        <div>Type: Congés payés</div>
+        <div>Motif du refus: Période de forte activité, demande trop tardive</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  © 2025 FlexiDays – Tableau de bord de gestion des congés
+</footer>
+
+</body>
+</html>

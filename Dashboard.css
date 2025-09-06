@@ -1,0 +1,232 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+
+body {
+ font-family: "Segoe UI", sans-serif;
+  /* background: linear-gradient(to bottom, #F0F3FF, #E8EDF7); */
+   background: linear-gradient(125deg, #cbb597, #6DD5FA);
+  color: #1B263B;
+  line-height: 1.8;
+  
+  
+}
+
+/* HEADER */
+header {
+   background: linear-gradient(90deg, #1B263B, #2C3E91);
+  color: white;
+  padding: 20px 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+ .TitrePrincipal{
+  text-align: center;
+  font-size: 37px;
+  margin: 25px 0 5px 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+
+ .ParagraphePrincipal{
+  margin-left: 95px;
+  margin-bottom: 25px;
+  /* font-family: Georgia, 'Times New Roman', Times, serif; */
+  font-family: 'Mystery Quest';
+  font-size:25px;
+  font-style:italic;
+  text-align: center;
+  
+ }
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+.user-icons span {
+  margin-left: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* MAIN CONTENT */
+main {
+  padding: 20px;
+}
+
+main h1 {
+  font-size: 37px;
+  margin-bottom: 5px;
+}
+
+main p {
+  color: #201717;
+  margin-bottom: 2px;
+}
+
+.section h2 {
+  
+  color: #856404;
+   font-family: 'Mystery Quest';
+  text-align: center;
+  margin-left: 45px;
+  margin-right: 45px;
+  border-radius: 8px;
+  
+}
+
+.section{
+  
+  
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+
+}
+
+.notification {
+ 
+  color: #856404;
+  padding: 12px;
+  margin:auto;
+  text-align: center;
+  margin-left: 45px;
+  margin-right: 45px;
+  border-radius: 8px;
+}
+
+ .stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+} 
+
+ .box {
+  
+  
+  width:400px;
+  height:280px;
+  gap:15px;
+  background-color: #eae6e0;
+  padding: 30px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(147, 9, 9, 0.05); 
+  margin :auto;
+  margin-top: 40px;
+}
+
+.TitreSecondaire{
+  font-size: xx-large;
+  /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  */
+  font-family:'Mystery Quest' ;
+  
+}
+
+ .ParagrapheSecondaire{
+  margin-left: 81px;
+  margin-bottom: 25px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size:22px;
+  font-style:bold;
+  
+ }
+
+.box h3 {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #333333;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.box p {
+  margin-bottom: 12px;
+}
+
+  .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+} 
+ 
+.actions button {
+  /* background: #f1e8e8 ; */
+  /* color:#856404; */
+
+  color: #4b1802;
+  font-style: italic;
+  background-color: #dacebc;
+   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border: none;
+  padding: 18px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 22px;
+  width: 300px;
+  font-weight:bold;
+  margin: auto;   
+} 
+
+.enattente{
+
+  display: flex;
+  justify-content: space-between;
+  margin:20px;
+  align-items: center;
+  font-size: large;
+
+}
+
+.number {
+  background: linear-gradient(135deg, #6DD5FA, #2980B9);
+  color: white;
+  border-radius: 50%;
+  padding: 6px 12px;
+  font-weight: bold;
+}
+
+.ETE{
+  display: flex;
+  flex-direction: column;
+  border-left: 8px solid   #2980B9;
+  padding-left: 15px;
+  margin-left: 30px;  
+  font-size: large;
+}  
+
+footer {
+  
+  color: rgb(70, 22, 14);
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "italiana";
+  background-color: rgb(234, 227, 224); 
+}
+
