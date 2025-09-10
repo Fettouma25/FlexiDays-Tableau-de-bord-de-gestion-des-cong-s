@@ -223,4 +223,9 @@ footer {
   font-size: 15px;
   font-weight: bold;
   background-color: rgb(234, 227, 224); 
+
 }
+
+.status.en-attente { background-color: #ffc107; color: #000; padding: 2px 6px; border-radius: 4px; }
+.status.approuvé { background-color: #28a745; color: #fff; padding: 2px 6px; border-radius: 4px; }
+.status.refusé { background-color: #dc3545; color: #fff; padding: 2px 6px; border-radius: 4px; }

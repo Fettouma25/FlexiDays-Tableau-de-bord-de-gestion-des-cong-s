@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mes congés</title>
 <link rel="stylesheet" href="Mesconges.css">
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
 </head>
 <body>
 
@@ -27,23 +29,23 @@
   <div class="ParagraphePrincipal">Consultez et gérez vos demandes de congés</div>
 
   <!-- SUMMARY CARDS -->
-  <div class="summary">
+  <div class="summary" id="summaryCards">
     <div class="summary-box">
       <span>📅</span>
       <div class="number">23</div>
       <div class="label">Solde restant</div>
     </div>
-    <div class="summary-box">
+    <div class="summary-box" id="summaryCards">
       <span>✅</span>
       <div class="number">12</div>
       <div class="label">Approuvés</div>
     </div>
-    <div class="summary-box">
+    <div class="summary-box" id="summaryCards">
       <span>⏳</span>
       <div class="number">2</div>
       <div class="label">En attente</div>
     </div>
-    <div class="summary-box">
+    <div class="summary-box" id="summaryCards">
       <span>❌</span>
       <div class="number">1</div>
       <div class="label">Refusés</div>
@@ -51,7 +53,7 @@
   </div>
 
   <!-- LEAVE CARDS -->
-  <div class="leave-section">
+  <div class="leave-section" id="leaveSection">
     <div class="leave-card">
       <div class="leave-card-header">
         <h3>Congés d'été</h3>
@@ -98,6 +100,89 @@
 <footer>
   © 2025 FlexiDays – Tableau de bord de gestion des congés
 </footer>
+
+
+<script>
+const connected_user = 1; // ID de l'utilisateur connecté
+
+const updateDashboard = async () => {
+  try {
+    const res = await axios.get("http://localhost:4000/conges");
+    const userData = res.data.find(emp => emp.id_employee === connected_user);
+
+    if (!userData || !userData.conges) {
+      console.log("Aucun congé trouvé pour cet utilisateur.");
+      return;
+    }
+
+    const conges = userData.conges;
+
+    // --- SUMMARY CARDS ---
+    const summaryCards = document.getElementById("summaryCards");
+    const approuves = conges.filter(c => c.status_conge === "approuvé").length;
+    const enAttente = conges.filter(c => c.status_conge === "en attente").length;
+    const refuses = conges.filter(c => c.status_conge === "refusé").length;
+    const solde = 30 - conges.reduce((sum, c) => sum + c.duree, 0); // exemple solde max 30 jours
+
+    summaryCards.innerHTML = `
+      <div class="summary-box"><span>📅</span><div class="number">${solde}</div><div class="label">Solde restant</div></div>
+      <div class="summary-box"><span>✅</span><div class="number">${approuves}</div><div class="label">Approuvés</div></div>
+      <div class="summary-box"><span>⏳</span><div class="number">${enAttente}</div><div class="label">En attente</div></div>
+      <div class="summary-box"><span>❌</span><div class="number">${refuses}</div><div class="label">Refusés</div></div>
+    `;
+
+    // --- LEAVE CARDS ---
+    const leaveSection = document.getElementById("leaveSection");
+    leaveSection.innerHTML = "";
+
+    conges.forEach(conge => {
+      const card = document.createElement("div");
+      card.classList.add("leave-card");
+
+      card.innerHTML = `
+        <div class="leave-card-header">
+          <h3>${conge.type_conge}</h3>
+          <span class="status ${conge.status_conge.replace(" ", "-")}">${conge.status_conge}</span>
+        </div>
+        <div class="leave-card-details">
+          <div>Du ${conge.date_debut} au ${conge.date_fin}</div>
+          <div>Durée: ${conge.duree} jours</div>
+          <div>Type: ${conge.type_conge}</div>
+        </div>
+        <div class="leave-card-actions">
+          <button class="edit" data-id="${conge.id_conge}">Modifier</button>
+          <button class="cancel" data-id="${conge.id_conge}">Annuler</button>
+        </div>
+      `;
+      leaveSection.appendChild(card);
+    });
+
+    // --- Actions boutons ---
+    document.querySelectorAll(".edit").forEach(btn => {
+      btn.addEventListener("click", e => {
+        const congeId = e.target.dataset.id;
+        alert(`Modifier le congé ID: ${congeId} (à implémenter)`);
+      });
+    });
+
+    document.querySelectorAll(".cancel").forEach(btn => {
+      btn.addEventListener("click", e => {
+        const congeId = e.target.dataset.id;
+        if(confirm("Voulez-vous vraiment annuler ce congé ?")) {
+          alert(`Annuler le congé ID: ${congeId} (à implémenter)`);
+        }
+      });
+    });
+
+  } catch (error) {
+    console.error("Erreur lors de la récupération des congés :", error);
+  }
+};
+
+// Appel au chargement du DOM
+document.addEventListener("DOMContentLoaded", updateDashboard);
+</script>
+
 
 </body>
 </html>

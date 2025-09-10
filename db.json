@@ -1,0 +1,130 @@
+{
+  "conges": [
+    {
+      "id_employee": 1,
+      "nom_employee": "Albert",
+      "prenom_employee": "Zitan",
+      "conges": [
+        {
+          "id_conge": 1,
+          "type_conge": "Congé payé",
+          "status_conge": "en attente",
+          "justification": "Voyage familial",
+          "date_debut": "2025-01-22",
+          "date_fin": "2025-01-25",
+          "duree": 4
+        },
+        {
+          "id_conge": 2,
+          "type_conge": "Congé maladie",
+          "status_conge": "approuvé",
+          "justification": "Fièvre",
+          "date_debut": "2025-02-10",
+          "date_fin": "2025-02-12",
+          "duree": 3
+        },
+        {
+          "id_conge": 3,
+          "type_conge": "Sans solde",
+          "status_conge": "refusé",
+          "justification": "Non justifié",
+          "date_debut": "2025-03-05",
+          "date_fin": "2025-03-06",
+          "duree": 2
+        },
+        {
+          "id_conge": 4,
+          "type_conge": "Congé payé",
+          "status_conge": "approuvé",
+          "justification": "Mariage",
+          "date_debut": "2025-04-15",
+          "date_fin": "2025-04-20",
+          "duree": 6
+        },
+        {
+          "id_conge": 5,
+          "type_conge": "Congé payé",
+          "status_conge": "en attente",
+          "justification": "Voyage scolaire",
+          "date_debut": "2025-05-02",
+          "date_fin": "2025-05-03",
+          "duree": 2
+        }
+      ],
+      "notifications": [
+        {
+          "id_notif": 1,
+          "message": "Votre demande de congé du 22/01/2025 est en attente.",
+          "status": "non_lu"
+        },
+        {
+          "id_notif": 2,
+          "message": "Votre congé maladie du 10/02/2025 a été approuvé.",
+          "status": "lu"
+        }
+      ]
+    },
+    {
+      "id_employee": 2,
+      "nom_employee": "Meliva",
+      "prenom_employee": "maric",
+      "conges": [
+        {
+          "id_conge": 6,
+          "type_conge": "Congé maladie",
+          "status_conge": "approuvé",
+          "justification": "Hospitalisation",
+          "date_debut": "2025-02-01",
+          "date_fin": "2025-02-05",
+          "duree": 5
+        },
+        {
+          "id_conge": 7,
+          "type_conge": "Congé payé",
+          "status_conge": "refusé",
+          "justification": "Raisons personnelles",
+          "date_debut": "2025-03-15",
+          "date_fin": "2025-03-16",
+          "duree": 2
+        },
+        {
+          "id_conge": 8,
+          "type_conge": "Sans solde",
+          "status_conge": "en attente",
+          "justification": "Voyage urgent",
+          "date_debut": "2025-04-01",
+          "date_fin": "2025-04-03",
+          "duree": 3
+        },
+        {
+          "id_conge": 9,
+          "type_conge": "Congé payé",
+          "status_conge": "approuvé",
+          "justification": "Naissance",
+          "date_debut": "2025-05-10",
+          "date_fin": "2025-05-14",
+          "duree": 5
+        },
+        {
+          "id_conge": 10,
+          "type_conge": "Congé payé",
+          "status_conge": "en attente",
+          "justification": "Voyage",
+          "date_debut": "2025-06-20",
+          "date_fin": "2025-06-22",
+          "duree": 3
+        }
+      ],
+      "notifications": [
+        {
+          "id_notif": 3,
+          "message": "Votre congé maladie du 01/02/2025 a été approuvé.",
+          "status": "lu"
+        },
+        {
+          "id_notif": 4,
+          "message": "Votre demande de congé du 15/03/2025 a été refusée.",
+          "status": "non_lu"
+        }
+      ]
+    }]}
